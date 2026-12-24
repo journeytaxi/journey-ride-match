@@ -1,8 +1,8 @@
-# Luxoro Ride Match
+# Journey Ride Match
 
-A free memory card game for the browser. Flip the cards, match every pair and finish with as few moves as you can. Each card shows a ride from the world of [Luxoro Chauffeurs](https://luxoro.ca/): airport, wedding, corporate, city tour and more.
+A free memory card game for the browser. Flip the cards, match every pair and finish with as few moves as you can. Each card shows a ride from the world of a [chauffeur service](https://luxoro.ca/): airport, wedding, corporate, city tour and more.
 
-**[Play the game online](https://journeytaxi.github.io/luxoro-ride-match/)**
+**[Play the game online](https://journeytaxi.github.io/journey-ride-match/)**
 
 ![Gameplay screenshot](docs/screenshot-game.png)
 
@@ -17,7 +17,7 @@ A free memory card game for the browser. Flip the cards, match every pair and fi
 - [Customize the game](#customize-the-game)
 - [Project files](#project-files)
 - [Browser support](#browser-support)
-- [About Luxoro](#about-luxoro)
+- [About the project](#about-the-project)
 - [License](#license)
 
 ## How to play
@@ -65,8 +65,8 @@ You do not need to install anything. The whole game is one file.
 **Option 2: use a local server**
 
 ```bash
-git clone https://github.com/journeytaxi/luxoro-ride-match.git
-cd luxoro-ride-match
+git clone https://github.com/journeytaxi/journey-ride-match.git
+cd journey-ride-match
 python3 -m http.server 8000
 ```
 
@@ -92,7 +92,7 @@ All code is in `index.html`. You do not need a build step.
 ## Project files
 
 ```
-luxoro-ride-match/
+journey-ride-match/
 ├── index.html        The full game (HTML, CSS and JavaScript)
 ├── README.md         This guide
 ├── LICENSE           MIT license
@@ -105,9 +105,9 @@ luxoro-ride-match/
 
 Works in current versions of Chrome, Edge, Firefox and Safari, on desktop and mobile. The game uses no external libraries and makes no network requests.
 
-## About Luxoro
+## About the project
 
-Luxoro Chauffeurs is a chauffeur service in the Toronto area. The cards in this game follow the real services:
+Journey Ride Match is made by Journey Taxi. The cards in this game follow real chauffeur services in the Toronto area:
 
 - [Airport transfers](https://luxoro.ca/services/airport-transfers)
 - [Corporate travel](https://luxoro.ca/services/corporate-travel)
@@ -116,7 +116,7 @@ Luxoro Chauffeurs is a chauffeur service in the Toronto area. The cards in this 
 - [Long distance travel](https://luxoro.ca/services/long-distance-travel)
 - [VIP and executive rides](https://luxoro.ca/services/vip-executive)
 
-To learn more or plan a trip, visit [luxoro.ca](https://luxoro.ca/).
+To learn more or plan a trip, visit the [chauffeur service website](https://luxoro.ca/).
 
 ## License
 
